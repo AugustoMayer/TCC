@@ -1,0 +1,21 @@
+{
+    "id": "rede_0003",
+    "nome": "kkkkk",
+    "arquitetura": "U-Net",
+    "num_classes": 7,
+    "nomes_classes": [
+        "n1",
+        "n2",
+        "n3",
+        "n4",
+        "n5",
+        "n6",
+        "n7"
+    ],
+    "data_criacao": "2025-08-14 08:42:49",
+    "parametros": {
+        "taxa_aprendizado": 0.001,
+        "epocas_treinadas": 0
+    },
+    "modelo_salvo": false
+}
